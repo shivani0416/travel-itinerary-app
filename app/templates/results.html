@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Plan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1 style="text-align:center;">
+    ✈️ {{ place.name }} - {{ days }} Day Plan
+</h1>
+
+<div class="card" style="max-width:500px;margin:auto;">
+    <p>⭐ Rating: {{ place.rating }}</p>
+    <p>🎭 Vibe: {{ place.vibe }}</p>
+    <p>💰 Budget: {{ place.budgetCategory }}</p>
+    <p>🌤️ Season: {{ place.bestSeason | join(', ') }}</p>
+</div>
+
+<h2 style="text-align:center;">🗺️ Your Itinerary</h2>
+
+<div class="card-container">
+    {% for day in itinerary %}
+        <div class="card">
+            <h3>Day {{ day.day }}</h3>
+            <p>📍 {{ day.activity }}</p>
+            <p>💸 Budget: {{ day.budget }}</p>
+        </div>
+    {% endfor %}
+</div>
+
+<div style="text-align:center; margin-top:20px;">
+    <a href="/cheaper?budget={{ place.budgetCategory }}&type={{ request.args.get('type') }}">
+        <button>💰 Show Cheaper Alternatives</button>
+    </a>
+</div>
+
+</body>
+</html>

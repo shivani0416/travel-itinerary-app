@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cheaper Options</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<h1 style="text-align:center;">💸 Cheaper Travel Options</h1>
+
+<div class="card-container">
+    {% for place in places %}
+        <div class="card">
+            <h3>{{ place.name }}</h3>
+            <p>⭐ {{ place.rating }}</p>
+            <p>🎭 {{ place.vibe }}</p>
+            <p>💰 {{ place.budgetCategory }}</p>
+            <p>🌤️ {{ place.bestSeason | join(', ') }}</p>
+            <p>🏷️ {{ place.tags | join(', ') }}</p>
+        </div>
+    {% endfor %}
+</div>
+
+</body>
+</html>

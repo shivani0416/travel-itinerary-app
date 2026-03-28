@@ -1,0 +1,3419 @@
+{
+  "destinations": {
+    "IN001": {
+      "id": "IN001",
+      "name": "Goa",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 3000,
+      "budgetRange": {
+        "min": 1500,
+        "max": 6000
+      },
+      "bestSeason": [
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "beach",
+        "party",
+        "relaxed",
+        "vibrant"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "solo",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN034",
+          "reason": "Quieter beach town, significantly cheaper"
+        },
+        {
+          "placeId": "IN029",
+          "reason": "Budget coastal retreat with spiritual charm"
+        },
+        {
+          "placeId": "IN018",
+          "reason": "Beach and culture mix at lower price"
+        }
+      ],
+      "description": "Goa is India's ultimate beach destination, blending sun-soaked shores with a lively nightlife scene and Portuguese-influenced culture. From the packed sands of Baga to the quieter coves of Palolem, it offers something for every kind of traveller. Its vibrant beach shacks, seafood cuisine, and year-round festive energy make it endlessly magnetic.",
+      "placeId": "IN001"
+    },
+    "IN002": {
+      "id": "IN002",
+      "name": "Manali",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 5000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "adventure",
+        "mountain",
+        "romantic",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "solo",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "IN015",
+          "reason": "Remote Himalayan adventure, similar vibe at lower cost"
+        },
+        {
+          "placeId": "IN006",
+          "reason": "Romantic mountain escape, more affordable"
+        },
+        {
+          "placeId": "IN012",
+          "reason": "Colonial hill station, budget-friendlier mountain trip"
+        }
+      ],
+      "description": "Manali is a high-altitude escape in the Kullu Valley, beloved for its dramatic Himalayan scenery and adventure sports ranging from skiing to river rafting. The old town's apple orchards, pine forests, and Hadimba Temple offer a calm counterpoint to its adrenaline-fuelled reputation. It is equally popular as a romantic retreat and a launchpad for Leh-Ladakh road trips.",
+      "placeId": "IN002"
+    },
+    "IN003": {
+      "id": "IN003",
+      "name": "Jaipur",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2200,
+      "budgetRange": {
+        "min": 1000,
+        "max": 5000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "cultural",
+        "heritage",
+        "royal",
+        "vibrant"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "IN024",
+          "reason": "Blue City royal heritage, similar price range"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Regal palaces and culture at low budget"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Spiritual desert town with cultural depth, very cheap"
+        }
+      ],
+      "description": "Jaipur, the Pink City, is a living showcase of Rajputana grandeur, with towering forts, ornate palaces, and bustling bazaars filled with textiles and gemstones. The Amber Fort and City Palace rank among India's most iconic heritage sites. Its royal architecture, vibrant street food scene, and artisan traditions make it a must-visit on any India itinerary.",
+      "placeId": "IN003"
+    },
+    "IN004": {
+      "id": "IN004",
+      "name": "Rishikesh",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1200,
+      "budgetRange": {
+        "min": 600,
+        "max": 2500
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "spiritual",
+        "adventure",
+        "nature",
+        "wellness"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN008",
+          "reason": "Deep Ganga spirituality at same budget"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Sacred desert town, equally affordable"
+        },
+        {
+          "placeId": "IN031",
+          "reason": "Offbeat Himalayan trekking at low cost"
+        }
+      ],
+      "description": "Rishikesh sits at the foothills of the Himalayas where the Ganges runs swift and clear, drawing yogis, backpackers, and adventure seekers in equal measure. World-class white-water rafting, bungee jumping, and a thriving wellness retreat culture define its modern identity. Evening aarti ceremonies on the ghats give the town an irreplaceable spiritual soul.",
+      "placeId": "IN004"
+    },
+    "IN005": {
+      "id": "IN005",
+      "name": "Kerala Backwaters",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 6000,
+      "budgetRange": {
+        "min": 3000,
+        "max": 12000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "relaxed",
+        "nature",
+        "romantic",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "IN013",
+          "reason": "Misty tea gardens with similar romantic scenery, medium budget"
+        },
+        {
+          "placeId": "IN010",
+          "reason": "Lush nature retreat in Coorg, more affordable"
+        },
+        {
+          "placeId": "IN017",
+          "reason": "Scenic hill romance in Ooty, very budget-friendly"
+        }
+      ],
+      "description": "The Kerala Backwaters are a serene network of lagoons, canals, and lakes winding through villages fringed with coconut palms and paddy fields. A houseboat stay here is one of India's most iconic slow-travel experiences, drifting past fishermen and lotus ponds in total tranquillity. The region's Ayurvedic spas and fresh seafood cuisine complete an utterly rejuvenating escape.",
+      "placeId": "IN005"
+    },
+    "IN006": {
+      "id": "IN006",
+      "name": "Darjeeling",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1500,
+      "budgetRange": {
+        "min": 800,
+        "max": 3000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "scenic",
+        "romantic",
+        "nature",
+        "mountain"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "IN033",
+          "reason": "Quieter Bengal hills retreat at same low budget"
+        },
+        {
+          "placeId": "IN026",
+          "reason": "Romantic misty hills in Tamil Nadu, comparable price"
+        },
+        {
+          "placeId": "IN017",
+          "reason": "Classic south Indian hill escape, equally inexpensive"
+        }
+      ],
+      "description": "Darjeeling perches dramatically on a Himalayan ridge, offering front-row views of Kanchenjunga, the world's third-highest peak. Its colonial-era toy train, mist-wrapped tea gardens, and charming market streets carry a timeless, unhurried charm. A sunrise view from Tiger Hill and a cup of first-flush Darjeeling tea are experiences that stay with visitors for a lifetime.",
+      "placeId": "IN006"
+    },
+    "IN007": {
+      "id": "IN007",
+      "name": "Ladakh",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 5500,
+      "budgetRange": {
+        "min": 3000,
+        "max": 10000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "adventure",
+        "mountain",
+        "scenic",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "instagrammable",
+        "luxury"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "IN015",
+          "reason": "Comparable stark Himalayan scenery, medium budget"
+        },
+        {
+          "placeId": "IN035",
+          "reason": "Remote Nubra sand dunes and mountains, slightly cheaper"
+        },
+        {
+          "placeId": "IN002",
+          "reason": "Mountain adventure in Manali, significantly more affordable"
+        }
+      ],
+      "description": "Ladakh is a high-altitude desert of staggering beauty, where turquoise lakes mirror stark snow-capped peaks and ancient Buddhist monasteries cling to cliff faces. The Pangong Lake, Nubra Valley sand dunes, and Khardung La pass are world-famous for good reason. It is a place that genuinely feels like the roof of the world.",
+      "placeId": "IN007"
+    },
+    "IN008": {
+      "id": "IN008",
+      "name": "Varanasi",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1000,
+      "budgetRange": {
+        "min": 500,
+        "max": 2500
+      },
+      "bestSeason": [
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "spiritual",
+        "cultural",
+        "heritage",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN016",
+          "reason": "Sacred Pushkar with similar spiritual vibrancy, same cost"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Royal temple heritage in Mysuru, equally affordable"
+        },
+        {
+          "placeId": "IN011",
+          "reason": "Ancient Hampi ruins and cultural depth, same budget"
+        }
+      ],
+      "description": "Varanasi is one of the world's oldest continuously inhabited cities, a spiritual epicentre where life and death play out publicly along the banks of the Ganges. The dawn boat ride past the ghats, with priests performing rituals in the morning mist, is a profoundly moving experience. Its narrow lanes conceal silk weaving workshops, ancient temples, and centuries of living tradition.",
+      "placeId": "IN008"
+    },
+    "IN009": {
+      "id": "IN009",
+      "name": "Andaman Islands",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 7000,
+      "budgetRange": {
+        "min": 4000,
+        "max": 15000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "beach",
+        "adventure",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "IN022",
+          "reason": "Pristine island paradise, comparable experience"
+        },
+        {
+          "placeId": "IN001",
+          "reason": "Beach and adventure in Goa, much lower budget"
+        },
+        {
+          "placeId": "IN034",
+          "reason": "Quiet coastal waters in Diu, very affordable"
+        }
+      ],
+      "description": "The Andaman Islands are a remote tropical archipelago of pristine beaches, crystal-clear waters, and coral reefs teeming with marine life. Radhanagar Beach on Havelock Island consistently ranks among Asia's finest, while Neil Island offers a laid-back alternative. Snorkelling, scuba diving, and sea kayaking through mangrove creeks make this a paradise for nature lovers.",
+      "placeId": "IN009"
+    },
+    "IN010": {
+      "id": "IN010",
+      "name": "Coorg",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 3500,
+      "budgetRange": {
+        "min": 2000,
+        "max": 7000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "nature",
+        "relaxed",
+        "romantic",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN017",
+          "reason": "Similar hill nature romance in Ooty at low budget"
+        },
+        {
+          "placeId": "IN026",
+          "reason": "Misty Kodaikanal hills, very affordable"
+        },
+        {
+          "placeId": "IN013",
+          "reason": "Tea garden romance in Munnar, similar mid-range cost"
+        }
+      ],
+      "description": "Coorg, known as the Scotland of India, is a highland district draped in coffee and spice estates that fill the air with rich, earthy aromas. Misty hills, roaring waterfalls like Abbey Falls, and the ancient Namdroling Monastery give the region great variety. It is a perfect slow-travel destination for couples and nature enthusiasts seeking quiet forest trails and plantation stays.",
+      "placeId": "IN010"
+    },
+    "IN011": {
+      "id": "IN011",
+      "name": "Hampi",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 900,
+      "budgetRange": {
+        "min": 500,
+        "max": 2000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "offbeat",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "IN032",
+          "reason": "Ancient Khajuraho temples, similar heritage experience"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Mysuru palace culture at low cost"
+        },
+        {
+          "placeId": "IN008",
+          "reason": "Deep cultural immersion in Varanasi, equally cheap"
+        }
+      ],
+      "description": "Hampi is an extraordinary open-air museum spread across a boulder-strewn landscape along the Tungabhadra River. The ruins of the Vijayanagara Empire — temples, market streets, royal enclosures, and elephant stables — sprawl across 26 square kilometres of surreal scenery. It is a UNESCO World Heritage Site that feels like stepping into another era entirely.",
+      "placeId": "IN011"
+    },
+    "IN012": {
+      "id": "IN012",
+      "name": "Shimla",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2800,
+      "budgetRange": {
+        "min": 1500,
+        "max": 5500
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "mountain",
+        "romantic",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN006",
+          "reason": "More scenic Darjeeling at lower price"
+        },
+        {
+          "placeId": "IN033",
+          "reason": "Quiet offbeat hill retreat, budget-friendly"
+        },
+        {
+          "placeId": "IN026",
+          "reason": "Southern hill romance in Kodaikanal, more affordable"
+        }
+      ],
+      "description": "Shimla, the former summer capital of British India, is a charming hill station of Victorian architecture, pine forests, and panoramic Himalayan views. The Ridge, Christ Church, and the famous toy train from Kalka are its most beloved landmarks. In winter it transforms into a snowy wonderland popular with families and honeymooners.",
+      "placeId": "IN012"
+    },
+    "IN013": {
+      "id": "IN013",
+      "name": "Munnar",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 3000,
+      "budgetRange": {
+        "min": 1500,
+        "max": 6000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "nature",
+        "romantic",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN010",
+          "reason": "Coffee estate romance in Coorg at similar cost"
+        },
+        {
+          "placeId": "IN026",
+          "reason": "Romantic Kodaikanal hills at low budget"
+        },
+        {
+          "placeId": "IN017",
+          "reason": "Affordable Ooty scenery with romantic appeal"
+        }
+      ],
+      "description": "Munnar is a high-altitude tea garden paradise in the Western Ghats, its endless rolling hillsides carpeted in vibrant green. The cool mist, cascading waterfalls, and rare flora of Eravikulam National Park make it one of South India's most picturesque destinations. It is an ideal retreat for couples seeking scenic tranquillity and fresh mountain air.",
+      "placeId": "IN013"
+    },
+    "IN014": {
+      "id": "IN014",
+      "name": "Udaipur",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 5000,
+      "budgetRange": {
+        "min": 2500,
+        "max": 10000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "royal",
+        "romantic",
+        "heritage",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "IN003",
+          "reason": "Pink City royalty at medium budget"
+        },
+        {
+          "placeId": "IN024",
+          "reason": "Blue City heritage with scenic forts, lower cost"
+        },
+        {
+          "placeId": "IN025",
+          "reason": "Desert heritage romance in Jaisalmer, medium price"
+        }
+      ],
+      "description": "Udaipur is often called the Venice of the East, its shimmering lakes reflecting a skyline of marble palaces, ornate temples, and verdant hills. The Lake Palace floating on Pichola and the grand City Palace complex are among Rajasthan's most romantic sights. Rooftop restaurants, vibrant folk performances, and sunset boat rides make every evening magical.",
+      "placeId": "IN014"
+    },
+    "IN015": {
+      "id": "IN015",
+      "name": "Spiti Valley",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2000,
+      "budgetRange": {
+        "min": 1200,
+        "max": 4000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "adventure",
+        "offbeat",
+        "mountain",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "IN020",
+          "reason": "Parvati Valley offbeat adventure at same low cost"
+        },
+        {
+          "placeId": "IN031",
+          "reason": "Himalayan offbeat trek, budget-friendly"
+        },
+        {
+          "placeId": "IN023",
+          "reason": "Remote tribal valley with nature, comparable price"
+        }
+      ],
+      "description": "Spiti Valley is a cold desert mountain valley at 12,500 feet, one of India's most remote and otherworldly destinations. The monastery at Key Gompa, the fossil-rich Hikkim village, and the ancient mud fort of Dhankar are highlights of this stark yet beautiful landscape. Only accessible a few months a year, it rewards adventurous travellers with unparalleled silence and solitude.",
+      "placeId": "IN015"
+    },
+    "IN016": {
+      "id": "IN016",
+      "name": "Pushkar",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1100,
+      "budgetRange": {
+        "min": 600,
+        "max": 2500
+      },
+      "bestSeason": [
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "spiritual",
+        "cultural",
+        "vibrant",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.2,
+      "alternatives": [
+        {
+          "placeId": "IN008",
+          "reason": "Deeper Ganga spiritual experience at same budget"
+        },
+        {
+          "placeId": "IN004",
+          "reason": "Rishikesh spiritual adventure, equally affordable"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Cultural temple town at minimal cost"
+        }
+      ],
+      "description": "Pushkar is a small sacred town built around a holy lake, famous across India for its annual Camel Fair and its only Brahma temple in the world. Its ghats, colourful bazaars selling handicrafts and tie-dye garments, and rooftop cafés create a dreamy, timeless atmosphere. The town's gentle spiritual energy and desert sunsets make it a favourite among solo backpackers.",
+      "placeId": "IN016"
+    },
+    "IN017": {
+      "id": "IN017",
+      "name": "Ooty",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1400,
+      "budgetRange": {
+        "min": 800,
+        "max": 3000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "nature",
+        "scenic",
+        "romantic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.2,
+      "alternatives": [
+        {
+          "placeId": "IN026",
+          "reason": "Similar hill romance in Kodaikanal, same price range"
+        },
+        {
+          "placeId": "IN033",
+          "reason": "Quiet Bengal mountain retreat, comparable low cost"
+        },
+        {
+          "placeId": "IN006",
+          "reason": "Tea garden hills in Darjeeling, equally inexpensive"
+        }
+      ],
+      "description": "Ooty, the Queen of Hill Stations, sits in the Nilgiri Hills at over 2,200 metres, surrounded by tea estates, eucalyptus groves, and flower-filled botanical gardens. The narrow-gauge Nilgiri Mountain Railway, a UNESCO-listed heritage train ride, is one of its most beloved attractions. Its cool climate and scenic landscapes make it a classic South Indian escape year-round.",
+      "placeId": "IN017"
+    },
+    "IN018": {
+      "id": "IN018",
+      "name": "Pondicherry",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 5000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "relaxed",
+        "cultural",
+        "beach",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN034",
+          "reason": "Quieter coastal heritage in Diu, low budget"
+        },
+        {
+          "placeId": "IN029",
+          "reason": "Spiritual beach town at budget price"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Cultural offbeat town, very affordable"
+        }
+      ],
+      "description": "Pondicherry is a French colonial town on the Coromandel Coast, its signature yellow buildings and bougainvillea-lined streets giving it a distinctly Mediterranean feel. The Sri Aurobindo Ashram and the experimental township of Auroville attract spiritual seekers from around the world. Beach promenades, excellent French-Tamil cuisine, and a thriving café culture make it endlessly delightful.",
+      "placeId": "IN018"
+    },
+    "IN019": {
+      "id": "IN019",
+      "name": "Ranthambore",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 6500,
+      "budgetRange": {
+        "min": 3500,
+        "max": 12000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "wildlife",
+        "adventure",
+        "nature",
+        "scenic"
+      ],
+      "tags": [
+        "friends",
+        "couple",
+        "luxury"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN010",
+          "reason": "Wildlife fringe in Coorg, medium budget"
+        },
+        {
+          "placeId": "IN023",
+          "reason": "Offbeat nature and wildlife in Ziro, low cost"
+        },
+        {
+          "placeId": "IN027",
+          "reason": "Diverse Northeast wildlife and nature, budget option"
+        }
+      ],
+      "description": "Ranthambore National Park is one of India's premier wildlife reserves, offering some of the subcontinent's best chances of spotting Bengal tigers in their natural habitat. The ancient Ranthambore Fort, rising dramatically from within the park, adds a remarkable historical dimension to safaris. Jeep and canter rides through dry deciduous forests provide thrilling encounters with leopards, sloth bears, and crocodiles too.",
+      "placeId": "IN019"
+    },
+    "IN020": {
+      "id": "IN020",
+      "name": "Kasol",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1000,
+      "budgetRange": {
+        "min": 500,
+        "max": 2000
+      },
+      "bestSeason": [
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "offbeat",
+        "nature",
+        "adventure",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN031",
+          "reason": "Himalayan offbeat trekking at same budget"
+        },
+        {
+          "placeId": "IN023",
+          "reason": "Remote tribal offbeat valley, equally affordable"
+        },
+        {
+          "placeId": "IN033",
+          "reason": "Quiet offbeat retreat in Bengal hills, same cost"
+        }
+      ],
+      "description": "Kasol is a tiny backpacker haven in the Parvati Valley, sitting beside a roaring Himalayan river amid towering pine and deodar forests. The village is a gateway to some of Himachal Pradesh's finest treks, including Kheerganga and Pin Parvati Pass. Its eclectic café culture, Israeli food stalls, and chilled-out vibe have made it a cult destination on the backpacker circuit.",
+      "placeId": "IN020"
+    },
+    "IN021": {
+      "id": "IN021",
+      "name": "Mysuru",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1300,
+      "budgetRange": {
+        "min": 700,
+        "max": 2800
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "royal",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN011",
+          "reason": "Ancient Hampi heritage ruins at same low cost"
+        },
+        {
+          "placeId": "IN032",
+          "reason": "Khajuraho temple heritage, comparable budget"
+        },
+        {
+          "placeId": "IN008",
+          "reason": "Rich cultural and spiritual heritage, equally affordable"
+        }
+      ],
+      "description": "Mysuru is Karnataka's cultural capital, home to the magnificent illuminated Mysore Palace, one of India's most visited monuments. The city's wide, tree-lined streets, silk and sandalwood bazaars, and Chamundi Hills temple make it a deeply satisfying heritage destination. The ten-day Dasara festival, when the palace is lit by nearly one hundred thousand bulbs, is a spectacle unlike any other.",
+      "placeId": "IN021"
+    },
+    "IN022": {
+      "id": "IN022",
+      "name": "Lakshadweep",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 8000,
+      "budgetRange": {
+        "min": 5000,
+        "max": 18000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "beach",
+        "relaxed",
+        "scenic",
+        "offbeat"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "IN009",
+          "reason": "Andaman islands, comparable pristine beach experience"
+        },
+        {
+          "placeId": "IN001",
+          "reason": "Goa beach relaxation at medium budget"
+        },
+        {
+          "placeId": "IN034",
+          "reason": "Quiet coastal charm in Diu, very affordable"
+        }
+      ],
+      "description": "Lakshadweep is India's smallest Union Territory, a scatter of coral atolls in the Arabian Sea accessible only by permit, preserving their extraordinary natural purity. Agatti and Bangaram islands offer some of the world's most pristine snorkelling and scuba diving in clear, shallow lagoons. The near-total absence of mass tourism makes this an exclusive paradise for those seeking unspoiled serenity.",
+      "placeId": "IN022"
+    },
+    "IN023": {
+      "id": "IN023",
+      "name": "Ziro Valley",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1200,
+      "budgetRange": {
+        "min": 700,
+        "max": 2500
+      },
+      "bestSeason": [
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "offbeat",
+        "nature",
+        "cultural",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "IN027",
+          "reason": "Another Northeast offbeat gem at same low cost"
+        },
+        {
+          "placeId": "IN020",
+          "reason": "Parvati Valley offbeat nature, equally affordable"
+        },
+        {
+          "placeId": "IN031",
+          "reason": "Himalayan offbeat trek, same budget level"
+        }
+      ],
+      "description": "Ziro Valley is a lush, flat-bottomed valley in Arunachal Pradesh, home to the indigenous Apatani tribe and their unique land and water management systems. Pine-covered hills rise above rice fields and bamboo-stilt villages, creating a landscape of quiet, timeless beauty. The annual Ziro Music Festival draws travellers from across India seeking culture, nature, and community in one of the Northeast's most beautiful settings.",
+      "placeId": "IN023"
+    },
+    "IN024": {
+      "id": "IN024",
+      "name": "Jodhpur",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 5500
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "royal",
+        "heritage",
+        "vibrant",
+        "cultural"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN003",
+          "reason": "Pink City heritage and culture, same budget"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Royal temple culture at low cost"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Desert spiritual culture, very affordable"
+        }
+      ],
+      "description": "Jodhpur, the Blue City, dazzles with its dense tangle of cobalt-painted houses sprawling beneath the commanding bulk of Mehrangarh Fort. The fort's museum holds one of Rajasthan's finest collections of royal artefacts, armour, and miniature paintings. Vibrant spice markets, the scent of incense in old-town lanes, and spectacular sunsets over the desert make Jodhpur thoroughly captivating.",
+      "placeId": "IN024"
+    },
+    "IN025": {
+      "id": "IN025",
+      "name": "Jaisalmer",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 3000,
+      "budgetRange": {
+        "min": 1500,
+        "max": 7000
+      },
+      "bestSeason": [
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "adventure",
+        "heritage",
+        "offbeat",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "IN024",
+          "reason": "Jodhpur desert heritage, similar medium budget"
+        },
+        {
+          "placeId": "IN011",
+          "reason": "Offbeat heritage ruins at much lower cost"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Desert spiritual town, very affordable"
+        }
+      ],
+      "description": "Jaisalmer rises from the Thar Desert like a golden mirage, its sandstone fort and havelis glowing amber in the late afternoon light. Camel safaris into the Sam Sand Dunes, overnight camps under a canopy of stars, and evenings filled with folk music around campfires are the city's great pleasures. The living fort, with its narrow lanes and artisan shops, is unlike anything else in India.",
+      "placeId": "IN025"
+    },
+    "IN026": {
+      "id": "IN026",
+      "name": "Kodaikanal",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1500,
+      "budgetRange": {
+        "min": 800,
+        "max": 3200
+      },
+      "bestSeason": [
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "nature",
+        "romantic",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "budget"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN017",
+          "reason": "Ooty hills romance at same price range"
+        },
+        {
+          "placeId": "IN033",
+          "reason": "Quiet Bengal mountain retreat, comparable budget"
+        },
+        {
+          "placeId": "IN006",
+          "reason": "Darjeeling tea garden hills, equally inexpensive"
+        }
+      ],
+      "description": "Kodaikanal is a quiet hill station perched at 2,100 metres in the Palani Hills, its star-shaped lake surrounded by forests of pine, eucalyptus, and rhododendron. The misty valleys, the dramatic Pillar Rocks, and Coaker's Walk offer serene views and cool air far from the plains. It is a popular retreat for families and couples who value tranquillity over tourist bustle.",
+      "placeId": "IN026"
+    },
+    "IN027": {
+      "id": "IN027",
+      "name": "Shillong",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1300,
+      "budgetRange": {
+        "min": 700,
+        "max": 2800
+      },
+      "bestSeason": [
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "scenic",
+        "offbeat",
+        "nature",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN023",
+          "reason": "Ziro Valley offbeat Northeast nature, same budget"
+        },
+        {
+          "placeId": "IN033",
+          "reason": "Quiet Bengal hills retreat, comparable cost"
+        },
+        {
+          "placeId": "IN020",
+          "reason": "Kasol mountain nature escape, equally affordable"
+        }
+      ],
+      "description": "Shillong, the capital of Meghalaya, is a vibrant hill city nicknamed the Scotland of the East for its rolling green landscapes, waterfalls, and cool climate. Nearby Cherrapunji and Mawsynram hold records as the wettest places on Earth, nurturing jaw-dropping living root bridges deep in jungle gorges. Its lively music scene, Khasi market culture, and proximity to pristine lakes give Shillong a character entirely its own.",
+      "placeId": "IN027"
+    },
+    "IN028": {
+      "id": "IN028",
+      "name": "Mahabaleshwar",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2800,
+      "budgetRange": {
+        "min": 1400,
+        "max": 5500
+      },
+      "bestSeason": [
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "nature",
+        "relaxed",
+        "romantic",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.2,
+      "alternatives": [
+        {
+          "placeId": "IN026",
+          "reason": "Kodaikanal hill romance, much cheaper"
+        },
+        {
+          "placeId": "IN010",
+          "reason": "Coorg's lush nature at comparable cost"
+        },
+        {
+          "placeId": "IN017",
+          "reason": "Affordable Ooty hill retreat"
+        }
+      ],
+      "description": "Mahabaleshwar is the largest hill station in Maharashtra, sitting at 1,372 metres in the Sahyadri range with panoramic views over dense forested valleys. The town is celebrated for its strawberry farms, fresh cream, and local honey, giving it a distinctive culinary identity. Scenic viewpoints like Arthur's Seat and Wilson Point, along with tranquil boating on Venna Lake, make it a classic Monsoon escape.",
+      "placeId": "IN028"
+    },
+    "IN029": {
+      "id": "IN029",
+      "name": "Puri",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1100,
+      "budgetRange": {
+        "min": 600,
+        "max": 2500
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "beach",
+        "spiritual",
+        "cultural",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.1,
+      "alternatives": [
+        {
+          "placeId": "IN034",
+          "reason": "Diu coastal heritage at same budget"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Spiritual cultural town, equally low cost"
+        },
+        {
+          "placeId": "IN008",
+          "reason": "Sacred river town, same price range"
+        }
+      ],
+      "description": "Puri is one of Hinduism's four sacred dhams, its famous Jagannath Temple drawing millions of pilgrims each year, especially during the grand Rath Yatra chariot festival. The long, flat beach is one of Odisha's most popular, dotted with fishing boats and sand sculptors of international renown. The nearby Konark Sun Temple and Chilika Lake, Asia's largest brackish lagoon, enrich any visit considerably.",
+      "placeId": "IN029"
+    },
+    "IN030": {
+      "id": "IN030",
+      "name": "Agra",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2000,
+      "budgetRange": {
+        "min": 1000,
+        "max": 5000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "romantic",
+        "vibrant"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN003",
+          "reason": "Jaipur heritage romance at similar price"
+        },
+        {
+          "placeId": "IN032",
+          "reason": "Khajuraho architectural heritage, lower cost"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Mysuru royal heritage, very affordable"
+        }
+      ],
+      "description": "Agra is home to the Taj Mahal, arguably the world's greatest monument to love and one of the most recognised structures on earth. Beyond the Taj, the Agra Fort and the abandoned city of Fatehpur Sikri reveal the full grandeur of Mughal civilisation. The city's chaotic lanes and renowned Mughal cuisine, especially its petha sweets and kebabs, add vivid texture to any visit.",
+      "placeId": "IN030"
+    },
+    "IN031": {
+      "id": "IN031",
+      "name": "Chopta",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1000,
+      "budgetRange": {
+        "min": 600,
+        "max": 2200
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "adventure",
+        "spiritual",
+        "mountain",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "IN020",
+          "reason": "Kasol offbeat mountain valley, same low budget"
+        },
+        {
+          "placeId": "IN004",
+          "reason": "Rishikesh spiritual adventure hub, equally affordable"
+        },
+        {
+          "placeId": "IN023",
+          "reason": "Ziro Valley offbeat tribal trek, same cost"
+        }
+      ],
+      "description": "Chopta is a tiny, pristine meadow in Uttarakhand's Kedarnath Wildlife Sanctuary, often called the Mini Switzerland of India. The trail to Tungnath, the world's highest Shiva temple, passes through dense rhododendron forests that blaze crimson in spring. In winter the meadow transforms into a snow-covered wilderness, making it a hauntingly beautiful destination for snowshoers and birdwatchers.",
+      "placeId": "IN031"
+    },
+    "IN032": {
+      "id": "IN032",
+      "name": "Khajuraho",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 2200,
+      "budgetRange": {
+        "min": 1000,
+        "max": 4500
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "IN011",
+          "reason": "Hampi ancient ruins at much lower budget"
+        },
+        {
+          "placeId": "IN021",
+          "reason": "Mysuru temple heritage, low cost"
+        },
+        {
+          "placeId": "IN008",
+          "reason": "Varanasi cultural spiritual heritage, very affordable"
+        }
+      ],
+      "description": "Khajuraho is celebrated worldwide for its extraordinary group of medieval Hindu and Jain temples, their outer walls covered in intricate erotic and devotional sculptures of great artistic mastery. Set in the flat plains of Madhya Pradesh, the temples were largely forgotten for centuries before rediscovery, preserving them in remarkable condition. The sound-and-light show in the evening brings their ancient stories dramatically to life.",
+      "placeId": "IN032"
+    },
+    "IN033": {
+      "id": "IN033",
+      "name": "Rishyap",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1200,
+      "budgetRange": {
+        "min": 700,
+        "max": 2600
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "offbeat",
+        "nature",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "budget"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "IN026",
+          "reason": "Similar misty hill romance in Tamil Nadu, comparable price"
+        },
+        {
+          "placeId": "IN020",
+          "reason": "Kasol mountain nature at same budget"
+        },
+        {
+          "placeId": "IN017",
+          "reason": "Classic Ooty hill scenery, equally inexpensive"
+        }
+      ],
+      "description": "Rishyap is a tiny, largely undiscovered village in the Kalimpong district of West Bengal, perched at 8,000 feet with unobstructed views of the Kanchenjunga massif on clear mornings. Dense oak and rhododendron forests surround the village, which sees a fraction of Darjeeling's tourist footfall. It is a perfect destination for those seeking raw Himalayan beauty, birdsong, and absolute quiet.",
+      "placeId": "IN033"
+    },
+    "IN034": {
+      "id": "IN034",
+      "name": "Diu",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1300,
+      "budgetRange": {
+        "min": 700,
+        "max": 2800
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "beach",
+        "relaxed",
+        "offbeat",
+        "cultural"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "budget"
+      ],
+      "rating": 4.1,
+      "alternatives": [
+        {
+          "placeId": "IN029",
+          "reason": "Puri coastal spiritual retreat, same budget"
+        },
+        {
+          "placeId": "IN018",
+          "reason": "Pondicherry coastal culture, medium budget"
+        },
+        {
+          "placeId": "IN016",
+          "reason": "Pushkar offbeat cultural town, equally affordable"
+        }
+      ],
+      "description": "Diu is a small island off the Gujarat coast, formerly a Portuguese territory, its whitewashed churches, centuries-old fort, and palm-lined beaches giving it a distinctly Mediterranean character. The relaxed pace, low prices, and beautiful coastline make it an underrated gem compared to busier beach destinations. As a dry-area escape for Gujaratis and a hidden gem for travellers, it offers genuine charm without the crowds.",
+      "placeId": "IN034"
+    },
+    "IN035": {
+      "id": "IN035",
+      "name": "Nubra Valley",
+      "country": "India",
+      "category": "national",
+      "budgetCategory": "high",
+      "avgCostPerDay": 5000,
+      "budgetRange": {
+        "min": 2500,
+        "max": 9000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "adventure",
+        "mountain",
+        "scenic",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "IN015",
+          "reason": "Spiti Valley adventure at medium budget"
+        },
+        {
+          "placeId": "IN007",
+          "reason": "Broader Ladakh circuit, similar price tier"
+        },
+        {
+          "placeId": "IN002",
+          "reason": "Manali mountain adventure, significantly cheaper"
+        }
+      ],
+      "description": "Nubra Valley is a high-altitude cold desert valley in Ladakh, accessible via the Khardung La pass, one of the world's highest motorable roads. Its extraordinary landscapes include sand dunes where double-humped Bactrian camels roam, dramatic river confluences, and ancient monasteries. The remote villages of Diskit and Hunder feel genuinely untouched, offering a profoundly raw and beautiful experience.",
+      "placeId": "IN035"
+    },
+    "INT001": {
+      "id": "INT001",
+      "name": "Bali",
+      "country": "Indonesia",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 5000,
+      "budgetRange": {
+        "min": 2500,
+        "max": 12000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "beach",
+        "spiritual",
+        "vibrant",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "INT017",
+          "reason": "Chiang Mai spiritual culture at much lower cost"
+        },
+        {
+          "placeId": "INT025",
+          "reason": "Koh Samui beach relaxation at comparable price"
+        },
+        {
+          "placeId": "INT012",
+          "reason": "Sri Lanka beaches and culture, lower budget"
+        }
+      ],
+      "description": "Bali is Indonesia's most celebrated island, a place where terraced rice fields, ancient temples, and surf beaches coexist in extraordinary harmony. From the spiritual highlands of Ubud to the beach clubs of Seminyak and the surf breaks of Uluwatu, it caters to every kind of traveller. Its warm Hindu culture, exceptional cuisine, and lush tropical beauty have made it one of Asia's most-loved destinations.",
+      "placeId": "INT001"
+    },
+    "INT002": {
+      "id": "INT002",
+      "name": "Paris",
+      "country": "France",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 12000,
+      "budgetRange": {
+        "min": 7000,
+        "max": 25000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "romantic",
+        "cultural",
+        "vibrant",
+        "heritage"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "INT015",
+          "reason": "Prague romantic heritage at half the cost"
+        },
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon charm and culture, medium budget"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul east-west heritage romance, more affordable"
+        }
+      ],
+      "description": "Paris is the world's most visited city for good reason, an incomparable concentration of art, architecture, cuisine, and romance compressed into elegant Haussmann boulevards. The Eiffel Tower, Louvre, Notre-Dame, and Montmartre are merely the most famous of countless wonders. Parisian café culture, world-class gastronomy, and a fashion sensibility unmatched anywhere on earth make it a city one returns to again and again.",
+      "placeId": "INT002"
+    },
+    "INT003": {
+      "id": "INT003",
+      "name": "Bangkok",
+      "country": "Thailand",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 6000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "vibrant",
+        "cultural",
+        "party",
+        "street-food"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT017",
+          "reason": "Chiang Mai calmer cultural depth at same budget"
+        },
+        {
+          "placeId": "INT021",
+          "reason": "Ho Chi Minh City street-food vibrancy, equally affordable"
+        },
+        {
+          "placeId": "INT034",
+          "reason": "Kuala Lumpur modern cultural bustle, similar low cost"
+        }
+      ],
+      "description": "Bangkok is one of Asia's great megacities, a relentlessly energetic capital of gilded temples, chaotic street markets, rooftop bars, and world-class street food. The Grand Palace and Wat Pho anchor its spiritual heritage while Chatuchak Market and the night bazaars satisfy shoppers and food lovers. Its extraordinary value for money and excellent connectivity make it a natural first stop for first-time travellers to Southeast Asia.",
+      "placeId": "INT003"
+    },
+    "INT004": {
+      "id": "INT004",
+      "name": "Tokyo",
+      "country": "Japan",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 11000,
+      "budgetRange": {
+        "min": 6000,
+        "max": 20000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "cultural",
+        "vibrant",
+        "modern",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "INT014",
+          "reason": "Kyoto's traditional Japan at slightly lower cost"
+        },
+        {
+          "placeId": "INT008",
+          "reason": "Singapore modern vibrancy, comparable experience"
+        },
+        {
+          "placeId": "INT001",
+          "reason": "Bali cultural dynamism at medium budget"
+        }
+      ],
+      "description": "Tokyo is a city of dizzying contrasts, where futuristic technology and ancient Shinto shrines, Michelin-starred kaiseki restaurants and 500-yen ramen stalls exist side by side. Shinjuku, Shibuya, Harajuku, and Asakusa each offer a completely different facet of this endlessly layered metropolis. The precision, cleanliness, and thoughtfulness of daily life in Tokyo make it consistently one of the world's most remarkable travel experiences.",
+      "placeId": "INT004"
+    },
+    "INT005": {
+      "id": "INT005",
+      "name": "Dubai",
+      "country": "UAE",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 15000,
+      "budgetRange": {
+        "min": 8000,
+        "max": 30000
+      },
+      "bestSeason": [
+        "winter"
+      ],
+      "vibe": [
+        "luxury",
+        "modern",
+        "vibrant",
+        "adventure"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT008",
+          "reason": "Singapore modern luxury at lower cost"
+        },
+        {
+          "placeId": "INT018",
+          "reason": "Barcelona vibrant beach culture, cheaper"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul modernity and heritage at medium cost"
+        }
+      ],
+      "description": "Dubai is a city of superlatives — the world's tallest building, the largest mall, and some of the most ambitious man-made islands on earth. Beneath the glittering modern skyline lies a surprising heritage in the Al Fahidi district's wind-tower architecture and traditional souks. Its year-round sunshine, extraordinary shopping, desert safaris, and seamless infrastructure make it one of the Middle East's most compelling destinations.",
+      "placeId": "INT005"
+    },
+    "INT006": {
+      "id": "INT006",
+      "name": "Phuket",
+      "country": "Thailand",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 5500,
+      "budgetRange": {
+        "min": 2500,
+        "max": 12000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "beach",
+        "party",
+        "relaxed",
+        "vibrant"
+      ],
+      "tags": [
+        "friends",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT025",
+          "reason": "Koh Samui beach scene at similar price"
+        },
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok beach access and party culture, much cheaper"
+        },
+        {
+          "placeId": "INT017",
+          "reason": "Chiang Mai relaxed cultural option at lower cost"
+        }
+      ],
+      "description": "Phuket is Thailand's largest island and its most famous beach resort, offering a wide spectrum of experiences from the lively nightlife of Patong to the quieter limestone coves of the Phi Phi Islands. Luxury beach resorts, excellent Thai cuisine, and easy access to pristine offshore islands make it a natural choice for both families and party-goers. The Andaman Sea's emerald waters and dramatic karst scenery are simply stunning.",
+      "placeId": "INT006"
+    },
+    "INT007": {
+      "id": "INT007",
+      "name": "Maldives",
+      "country": "Maldives",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 25000,
+      "budgetRange": {
+        "min": 15000,
+        "max": 60000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "beach",
+        "luxury",
+        "romantic",
+        "relaxed"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.9,
+      "alternatives": [
+        {
+          "placeId": "INT013",
+          "reason": "Santorini romantic luxury beach at lower price"
+        },
+        {
+          "placeId": "INT006",
+          "reason": "Phuket beaches with luxury resorts, medium budget"
+        },
+        {
+          "placeId": "INT025",
+          "reason": "Koh Samui romantic beach stay, significantly cheaper"
+        }
+      ],
+      "description": "The Maldives is the ultimate luxury escape, a nation of over a thousand coral islands scattered across the Indian Ocean, each ringed by lagoons of improbable blue. Overwater bungalows, private beaches, and some of the world's finest snorkelling and diving reefs define the experience here. There is nowhere else quite like it on earth — a destination that genuinely feels like stepping into a postcard.",
+      "placeId": "INT007"
+    },
+    "INT008": {
+      "id": "INT008",
+      "name": "Singapore",
+      "country": "Singapore",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 10000,
+      "budgetRange": {
+        "min": 5000,
+        "max": 18000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "modern",
+        "vibrant",
+        "cultural",
+        "scenic"
+      ],
+      "tags": [
+        "friends",
+        "couple",
+        "solo",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT034",
+          "reason": "Kuala Lumpur modern Asian vibrancy at low cost"
+        },
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok cultural modernity at budget price"
+        },
+        {
+          "placeId": "INT001",
+          "reason": "Bali cultural vibrancy at medium budget"
+        }
+      ],
+      "description": "Singapore is a compact, immaculately planned city-state that manages to be simultaneously a world-class financial hub, a food paradise, and a garden city of tropical greenery. Gardens by the Bay, Sentosa Island, the hawker centres, and Little India each offer distinct and vivid experiences within minutes of each other. Its safety, efficiency, and extraordinary multicultural cuisine make it one of Asia's most enjoyable destinations.",
+      "placeId": "INT008"
+    },
+    "INT009": {
+      "id": "INT009",
+      "name": "Kathmandu",
+      "country": "Nepal",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2000,
+      "budgetRange": {
+        "min": 1000,
+        "max": 4500
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "spiritual",
+        "adventure",
+        "cultural",
+        "mountain"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara mountain adventure at same budget"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat culture and mountains, comparable cost"
+        },
+        {
+          "placeId": "INT012",
+          "reason": "Sri Lanka spiritual nature, similarly priced"
+        }
+      ],
+      "description": "Kathmandu is the chaotic, captivating capital of Nepal, a city where medieval temple squares, incense-heavy streets, and trekking outfitter shops all tumble together energetically. Durbar Square, Boudhanath Stupa, and Pashupatinath Temple are among the finest religious and historical sites in all of Asia. It is the traditional gateway to the Himalayas and the starting point for treks to Everest Base Camp and the Annapurna Circuit.",
+      "placeId": "INT009"
+    },
+    "INT010": {
+      "id": "INT010",
+      "name": "Amsterdam",
+      "country": "Netherlands",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 11000,
+      "budgetRange": {
+        "min": 6000,
+        "max": 20000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "cultural",
+        "relaxed",
+        "scenic",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT015",
+          "reason": "Prague scenic heritage relaxation at half the cost"
+        },
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon vibrant coastal culture at medium budget"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat scenic culture, very affordable"
+        }
+      ],
+      "description": "Amsterdam is one of Europe's most liveable and loveable cities, its concentric canal rings, narrow gabled houses, and world-class museums giving it a character found nowhere else. The Rijksmuseum, Van Gogh Museum, and Anne Frank House are culturally unmissable, while cycling through the Jordaan neighbourhood or along the tulip-lined countryside offers pure Dutch delight. Its celebrated tolerance and vibrant social scene make it endlessly welcoming.",
+      "placeId": "INT010"
+    },
+    "INT011": {
+      "id": "INT011",
+      "name": "Rome",
+      "country": "Italy",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 10000,
+      "budgetRange": {
+        "min": 5000,
+        "max": 18000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "romantic",
+        "vibrant"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "INT015",
+          "reason": "Prague romantic cobblestone heritage at medium budget"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul layered cultural heritage, more affordable"
+        },
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon hilly romance at medium cost"
+        }
+      ],
+      "description": "Rome is an open-air museum of two and a half millennia of civilisation, where the Colosseum, the Pantheon, Vatican City, and the Trevi Fountain are simply the greatest hits of an overwhelming historical landscape. Every neighbourhood, from Trastevere to Pigneto, has its own character, its own trattorias, its own secret courtyards. Italian coffee, pasta, and gelato consumed while surrounded by ancient beauty make Rome one of life's great pleasures.",
+      "placeId": "INT011"
+    },
+    "INT012": {
+      "id": "INT012",
+      "name": "Ella",
+      "country": "Sri Lanka",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 5500
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "cultural",
+        "nature",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara mountain scenery and relaxed vibe, same budget"
+        },
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu spiritual culture, equally affordable"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi cultural offbeat nature, similarly priced"
+        }
+      ],
+      "description": "Ella is a small, mist-wrapped mountain town in Sri Lanka's Hill Country, beloved for its emerald tea plantations, dramatic rail journeys, and relaxed café culture. The walk up Little Adam's Peak and views from Ella Rock reveal some of the most beautiful tropical highland scenery in Asia. The famous Nine Arch Bridge, an engineering marvel from the colonial era, is one of Sri Lanka's most photographed sights.",
+      "placeId": "INT012"
+    },
+    "INT013": {
+      "id": "INT013",
+      "name": "Santorini",
+      "country": "Greece",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 14000,
+      "budgetRange": {
+        "min": 8000,
+        "max": 28000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "romantic",
+        "scenic",
+        "luxury",
+        "beach"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "INT015",
+          "reason": "Prague romantic scenery at much lower cost"
+        },
+        {
+          "placeId": "INT028",
+          "reason": "Cape Town beach romance and scenic views, medium cost"
+        },
+        {
+          "placeId": "INT006",
+          "reason": "Phuket beach romance, significantly cheaper"
+        }
+      ],
+      "description": "Santorini is the jewel of the Greek Cyclades, an island of volcanic drama where whitewashed cubic villages cascade down black caldera cliffs above an impossibly blue sea. The iconic villages of Oia and Fira, the ancient site of Akrotiri, and the extraordinary sunsets over the Aegean are among Europe's most celebrated sights. For honeymooners and luxury travellers, it offers an experience of rare, breathtaking beauty.",
+      "placeId": "INT013"
+    },
+    "INT014": {
+      "id": "INT014",
+      "name": "Kyoto",
+      "country": "Japan",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 9000,
+      "budgetRange": {
+        "min": 5000,
+        "max": 16000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "heritage",
+        "spiritual",
+        "scenic",
+        "cultural"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "INT019",
+          "reason": "Bhutan deep spiritual heritage, different pricing model"
+        },
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu spiritual heritage at much lower cost"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul grand heritage and culture, medium budget"
+        }
+      ],
+      "description": "Kyoto is Japan's ancient imperial capital, a city of extraordinary cultural density where over 1,600 Buddhist temples, 400 Shinto shrines, and 17 UNESCO World Heritage Sites are woven into bamboo groves and traditional merchant streets. The geisha districts of Gion, the golden pavilion of Kinkaku-ji, and the thousands of vermillion torii gates at Fushimi Inari are unforgettable. It is the single city that most fully embodies classical Japanese civilisation.",
+      "placeId": "INT014"
+    },
+    "INT015": {
+      "id": "INT015",
+      "name": "Prague",
+      "country": "Czech Republic",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 6000,
+      "budgetRange": {
+        "min": 3000,
+        "max": 12000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "heritage",
+        "romantic",
+        "cultural",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon cobblestone romance at comparable budget"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat heritage culture, lower budget"
+        },
+        {
+          "placeId": "INT026",
+          "reason": "Marrakech vibrant heritage, similar price point"
+        }
+      ],
+      "description": "Prague is one of Central Europe's most beautifully preserved cities, its fairy-tale skyline of Gothic spires, baroque domes, and a medieval castle rising above the Vltava River largely intact after centuries. Charles Bridge, the Old Town Square, and Prague Castle are extraordinary architectural achievements explored on foot through cobblestone streets. Its vibrant arts scene, excellent beer culture, and affordable prices make it enormously popular with European and international visitors.",
+      "placeId": "INT015"
+    },
+    "INT016": {
+      "id": "INT016",
+      "name": "New York",
+      "country": "USA",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 16000,
+      "budgetRange": {
+        "min": 9000,
+        "max": 35000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "modern",
+        "vibrant",
+        "cultural",
+        "luxury"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT018",
+          "reason": "Barcelona vibrant modern culture at lower price"
+        },
+        {
+          "placeId": "INT010",
+          "reason": "Amsterdam cultural vibrancy, slightly cheaper"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul cultural modernity at medium budget"
+        }
+      ],
+      "description": "New York City is the greatest urban spectacle on earth, a city of relentless ambition and creativity where Manhattan's skyscrapers, Brooklyn's brownstones, and Queens' immigrant neighbourhoods form a mosaic of astonishing diversity. Times Square, Central Park, the Metropolitan Museum, and the High Line are just a few landmarks in a city where every block offers something new. Its energy, food culture, and cultural output are unmatched anywhere in the world.",
+      "placeId": "INT016"
+    },
+    "INT017": {
+      "id": "INT017",
+      "name": "Chiang Mai",
+      "country": "Thailand",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2200,
+      "budgetRange": {
+        "min": 1000,
+        "max": 5000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "cultural",
+        "relaxed",
+        "nature",
+        "spiritual"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu spiritual nature culture at same budget"
+        },
+        {
+          "placeId": "INT012",
+          "reason": "Ella natural scenery and culture, comparable price"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat cultural relaxation, similar cost"
+        }
+      ],
+      "description": "Chiang Mai is Northern Thailand's most beloved city, a cool, culturally rich destination of ancient walled temples, hill tribe villages, cooking schools, and elephant sanctuaries. The Sunday Night Market on Wualai Road and the atmospheric old city moat area give it a distinctly different character to Bangkok's frenetic pace. It is widely regarded as one of Asia's best cities for long-stay travellers, digital nomads, and those seeking a slower, more mindful experience.",
+      "placeId": "INT017"
+    },
+    "INT018": {
+      "id": "INT018",
+      "name": "Barcelona",
+      "country": "Spain",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 11000,
+      "budgetRange": {
+        "min": 6000,
+        "max": 22000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "vibrant",
+        "cultural",
+        "beach",
+        "party"
+      ],
+      "tags": [
+        "friends",
+        "couple",
+        "instagrammable",
+        "luxury"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul vibrant culture and coastal charm, lower cost"
+        },
+        {
+          "placeId": "INT006",
+          "reason": "Phuket beach party culture, much cheaper"
+        },
+        {
+          "placeId": "INT028",
+          "reason": "Cape Town beach vibrancy at medium budget"
+        }
+      ],
+      "description": "Barcelona is the capital of Catalonia and one of Europe's most stylish and energetic cities, a place where Antoni Gaudí's extraordinary architecture meets world-class beaches, tapas bars, and a fierce local identity. The Sagrada Família, Park Güell, and Las Ramblas are globally famous, while the Gothic Quarter's medieval lanes reward aimless wandering. Its Mediterranean climate, legendary nightlife, and passion for food and football make it endlessly vivid.",
+      "placeId": "INT018"
+    },
+    "INT019": {
+      "id": "INT019",
+      "name": "Bhutan",
+      "country": "Bhutan",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 18000,
+      "budgetRange": {
+        "min": 12000,
+        "max": 30000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "spiritual",
+        "nature",
+        "cultural",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "INT014",
+          "reason": "Kyoto spiritual heritage at similar experience level"
+        },
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu spiritual and cultural nature, budget-friendly"
+        },
+        {
+          "placeId": "INT012",
+          "reason": "Ella scenic natural spirituality at low cost"
+        }
+      ],
+      "description": "Bhutan is the world's only carbon-negative country, a Himalayan Buddhist kingdom that measures its success in Gross National Happiness rather than GDP, preserving its ancient culture, monasteries, and forests with extraordinary care. The Tiger's Nest Monastery perched on a cliff face, the Punakha Dzong, and pristine alpine valleys are highlights of a destination that feels entirely apart from the modern world. Its strict tourist policy ensures the experience remains exclusive and deeply meaningful.",
+      "placeId": "INT019"
+    },
+    "INT020": {
+      "id": "INT020",
+      "name": "Istanbul",
+      "country": "Turkey",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 6500,
+      "budgetRange": {
+        "min": 3000,
+        "max": 13000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "heritage",
+        "cultural",
+        "vibrant",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT026",
+          "reason": "Marrakech vibrant heritage culture at similar price"
+        },
+        {
+          "placeId": "INT029",
+          "reason": "Petra ancient heritage adventure, comparable budget"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat scenic heritage, lower cost"
+        }
+      ],
+      "description": "Istanbul is the only city on earth that spans two continents, its extraordinary skyline of minarets and domes rising above the Bosphorus where Europe meets Asia in a daily spectacle of ferries, fishermen, and seagulls. The Hagia Sophia, Blue Mosque, Grand Bazaar, and Topkapi Palace represent some of the finest architecture and collections in the world. Its legendary food culture — from simit bread to slow-cooked lamb kebabs — and chaotic, intoxicating energy make it utterly captivating.",
+      "placeId": "INT020"
+    },
+    "INT021": {
+      "id": "INT021",
+      "name": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2000,
+      "budgetRange": {
+        "min": 1000,
+        "max": 4500
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "vibrant",
+        "cultural",
+        "street-food",
+        "modern"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "INT027",
+          "reason": "Hanoi cultural street-food vibrancy, same budget"
+        },
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok street-food and culture at similar low cost"
+        },
+        {
+          "placeId": "INT034",
+          "reason": "Kuala Lumpur modern multicultural dynamism, comparable"
+        }
+      ],
+      "description": "Ho Chi Minh City is Vietnam's commercial engine, a city of motorbike-choked streets, French colonial architecture, and some of Southeast Asia's most vibrant street food and café culture. The War Remnants Museum and Cu Chi Tunnels offer sobering historical perspective while rooftop bars, the Ben Thanh Market, and the Bui Vien backpacker street provide relentless energy. It is a city changing at breathtaking speed yet retaining a distinctly Vietnamese soul.",
+      "placeId": "INT021"
+    },
+    "INT022": {
+      "id": "INT022",
+      "name": "London",
+      "country": "UK",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 14000,
+      "budgetRange": {
+        "min": 8000,
+        "max": 28000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "cultural",
+        "heritage",
+        "modern",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "friends",
+        "luxury"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT015",
+          "reason": "Prague heritage culture at medium budget"
+        },
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon vibrant coastal culture, significantly cheaper"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul crossroads heritage at medium cost"
+        }
+      ],
+      "description": "London is one of the world's most cosmopolitan and culturally rich capitals, a city where the Tower of London and Buckingham Palace coexist with cutting-edge contemporary art galleries, world-class theatre, and an extraordinary global restaurant scene. Its free national museums, iconic red buses and black cabs, and the vast green expanse of Hyde Park and Hampstead Heath give it a character of remarkable breadth and generosity. Despite its scale, London rewards slow exploration neighbourhood by neighbourhood.",
+      "placeId": "INT022"
+    },
+    "INT023": {
+      "id": "INT023",
+      "name": "Pokhara",
+      "country": "Nepal",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1800,
+      "budgetRange": {
+        "min": 900,
+        "max": 4000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "adventure",
+        "mountain",
+        "scenic",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu mountain culture at same budget"
+        },
+        {
+          "placeId": "INT012",
+          "reason": "Ella hill country scenery, comparable price"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi mountain scenic culture, equally affordable"
+        }
+      ],
+      "description": "Pokhara is Nepal's adventure capital and its most picturesque city, situated on the shores of Phewa Lake with the Annapurna and Machhapuchhre peaks rising dramatically behind the waterfront. It is the gateway to the Annapurna Circuit and Sanctuary treks, while paragliding from Sarangkot offers one of Asia's most spectacular aerial experiences. Its cafes, lakeside restaurants, and relaxed pace make it a beloved destination in its own right as well as a trekker's paradise.",
+      "placeId": "INT023"
+    },
+    "INT024": {
+      "id": "INT024",
+      "name": "Lisbon",
+      "country": "Portugal",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 6000,
+      "budgetRange": {
+        "min": 3000,
+        "max": 12000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "cultural",
+        "scenic",
+        "vibrant",
+        "relaxed"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat culture at lower cost"
+        },
+        {
+          "placeId": "INT026",
+          "reason": "Marrakech vibrant heritage, similar price"
+        },
+        {
+          "placeId": "INT029",
+          "reason": "Petra ancient scenic heritage, comparable budget"
+        }
+      ],
+      "description": "Lisbon is one of Europe's most charming and underrated capitals, a city of steep hills, pastel-painted facades, vintage trams, and the soulful music of fado wafting from restaurant doorways. The Jerónimos Monastery, Belém Tower, and the Alfama district's medieval lanes are its most celebrated sights. Its exceptional seafood, affordable prices relative to other Western European capitals, and warm Atlantic light have made it one of the continent's most fashionable destinations.",
+      "placeId": "INT024"
+    },
+    "INT025": {
+      "id": "INT025",
+      "name": "Koh Samui",
+      "country": "Thailand",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 5000,
+      "budgetRange": {
+        "min": 2500,
+        "max": 11000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "beach",
+        "relaxed",
+        "party",
+        "scenic"
+      ],
+      "tags": [
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "INT006",
+          "reason": "Phuket beach party at similar medium price"
+        },
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok beach access and vibrance, much cheaper"
+        },
+        {
+          "placeId": "INT017",
+          "reason": "Chiang Mai relaxed cultural option, more affordable"
+        }
+      ],
+      "description": "Koh Samui is Thailand's second-largest island and its most developed resort destination, offering a well-rounded mix of beautiful beaches, luxury spas, night markets, and water sports. Chaweng Beach provides the liveliest scene while Bophut's Fisherman's Village offers a quieter, more charming atmosphere. The Big Buddha Temple, Ang Thong Marine Park day trips, and world-class Thai massage centres round out an island that balances relaxation with activity exceptionally well.",
+      "placeId": "INT025"
+    },
+    "INT026": {
+      "id": "INT026",
+      "name": "Marrakech",
+      "country": "Morocco",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 5500,
+      "budgetRange": {
+        "min": 2500,
+        "max": 11000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "cultural",
+        "vibrant",
+        "heritage",
+        "offbeat"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul heritage cultural vibrancy, similar cost"
+        },
+        {
+          "placeId": "INT029",
+          "reason": "Petra dramatic offbeat heritage, comparable price"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat heritage at lower budget"
+        }
+      ],
+      "description": "Marrakech is a sensory overload in the best possible way, a medieval Moroccan city where a UNESCO-listed medina of souks, riads, and mosques provides one of the world's most immersive travel experiences. The Djemaa el-Fna square transforms each evening into an open-air theatre of storytellers, musicians, and food stalls. The Majorelle Garden, Ben Youssef Madrasa, and the surrounding Atlas Mountains make Marrakech one of Africa's finest destinations.",
+      "placeId": "INT026"
+    },
+    "INT027": {
+      "id": "INT027",
+      "name": "Hanoi",
+      "country": "Vietnam",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 1800,
+      "budgetRange": {
+        "min": 900,
+        "max": 4000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "cultural",
+        "heritage",
+        "vibrant",
+        "street-food"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.4,
+      "alternatives": [
+        {
+          "placeId": "INT021",
+          "reason": "Ho Chi Minh City street-food and culture, same budget"
+        },
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok vibrant cultural street-food, comparable cost"
+        },
+        {
+          "placeId": "INT034",
+          "reason": "Kuala Lumpur multicultural street food, slightly pricier"
+        }
+      ],
+      "description": "Hanoi is Vietnam's elegant, moody capital, a city of tree-lined boulevards, ancient pagodas, French colonial architecture, and the extraordinary living museum of its 36-street Old Quarter. Hoan Kiem Lake and the Ngoc Son Temple at its centre provide a tranquil focal point in an otherwise busy city. The city's celebrated street food culture — bun cha, pho, banh mi, and egg coffee among many specialities — is reason enough to visit.",
+      "placeId": "INT027"
+    },
+    "INT028": {
+      "id": "INT028",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 6000,
+      "budgetRange": {
+        "min": 3000,
+        "max": 12000
+      },
+      "bestSeason": [
+        "summer"
+      ],
+      "vibe": [
+        "scenic",
+        "adventure",
+        "beach",
+        "vibrant"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "couple",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT029",
+          "reason": "Petra adventure and scenic drama at comparable price"
+        },
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara adventure and scenic beauty, much cheaper"
+        },
+        {
+          "placeId": "INT026",
+          "reason": "Marrakech vibrant adventure culture, similar budget"
+        }
+      ],
+      "description": "Cape Town is one of the world's most spectacularly situated cities, its iconic Table Mountain providing a dramatic natural backdrop to beautiful beaches, diverse neighbourhoods, and a world-class wine region just an hour's drive away. Camps Bay, the Bo-Kaap, Robben Island, and the Cape of Good Hope are standout experiences in a destination of extraordinary natural and cultural richness. Its food and craft beer scene, Cape Malay cuisine, and year-round sunshine make it a genuinely exceptional destination.",
+      "placeId": "INT028"
+    },
+    "INT029": {
+      "id": "INT029",
+      "name": "Petra",
+      "country": "Jordan",
+      "category": "international",
+      "budgetCategory": "medium",
+      "avgCostPerDay": 6000,
+      "budgetRange": {
+        "min": 3000,
+        "max": 12000
+      },
+      "bestSeason": [
+        "winter",
+        "summer"
+      ],
+      "vibe": [
+        "heritage",
+        "adventure",
+        "offbeat",
+        "scenic"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "INT026",
+          "reason": "Marrakech offbeat heritage adventure at similar cost"
+        },
+        {
+          "placeId": "INT035",
+          "reason": "Tbilisi offbeat scenic heritage, much cheaper"
+        },
+        {
+          "placeId": "INT020",
+          "reason": "Istanbul ancient layered heritage at medium price"
+        }
+      ],
+      "description": "Petra is the ancient Nabataean city carved directly into rose-red sandstone cliffs in southern Jordan, one of the world's most extraordinary archaeological sites and a UNESCO World Heritage Site. The approach through the narrow Siq gorge, opening suddenly to reveal the Treasury facade, is one of travel's most theatrical moments. Beyond the Treasury lie a vast city of tombs, temples, a colonnaded street, and a high-altitude monastery requiring a serious hike to reach.",
+      "placeId": "INT029"
+    },
+    "INT030": {
+      "id": "INT030",
+      "name": "Queenstown",
+      "country": "New Zealand",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 13000,
+      "budgetRange": {
+        "min": 7000,
+        "max": 25000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "adventure",
+        "scenic",
+        "mountain",
+        "nature"
+      ],
+      "tags": [
+        "friends",
+        "solo",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.8,
+      "alternatives": [
+        {
+          "placeId": "INT033",
+          "reason": "Interlaken alpine adventure at similar cost"
+        },
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara mountain adventure at fraction of cost"
+        },
+        {
+          "placeId": "INT028",
+          "reason": "Cape Town scenic adventure, medium budget"
+        }
+      ],
+      "description": "Queenstown is New Zealand's adventure capital, a lakeside resort town beneath the jagged Remarkables mountain range that has built its reputation on bungee jumping, skydiving, jet boating, and some of the southern hemisphere's finest skiing. It is also a superb base for exploring the fjords of Milford Sound and the Lord of the Rings landscapes of Central Otago. Its sophisticated restaurant scene and proximity to Gibbston Valley's pinot noir wineries provide an excellent counterpoint to the adrenaline.",
+      "placeId": "INT030"
+    },
+    "INT031": {
+      "id": "INT031",
+      "name": "Colombo",
+      "country": "Sri Lanka",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2200,
+      "budgetRange": {
+        "min": 1100,
+        "max": 5000
+      },
+      "bestSeason": [
+        "winter",
+        "summer",
+        "monsoon"
+      ],
+      "vibe": [
+        "cultural",
+        "vibrant",
+        "beach",
+        "heritage"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget"
+      ],
+      "rating": 4.2,
+      "alternatives": [
+        {
+          "placeId": "INT012",
+          "reason": "Ella scenic culture in Sri Lanka, same price tier"
+        },
+        {
+          "placeId": "INT027",
+          "reason": "Hanoi cultural vibrancy, comparable budget"
+        },
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu heritage and culture, equally affordable"
+        }
+      ],
+      "description": "Colombo is Sri Lanka's sprawling commercial capital, a city of Dutch colonial buildings, Buddhist and Hindu temples, packed bazaars, and some of the finest urban street food in South Asia. The Pettah market, Galle Face Green, and the National Museum offer a full introduction to Sri Lankan culture and history. As a gateway to the island's beaches, hill country, and wildlife parks, Colombo rewards a day or two of exploration before heading onward.",
+      "placeId": "INT031"
+    },
+    "INT032": {
+      "id": "INT032",
+      "name": "Zurich",
+      "country": "Switzerland",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 18000,
+      "budgetRange": {
+        "min": 10000,
+        "max": 35000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "scenic",
+        "luxury",
+        "modern",
+        "nature"
+      ],
+      "tags": [
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.6,
+      "alternatives": [
+        {
+          "placeId": "INT033",
+          "reason": "Interlaken alpine nature and adventure, slightly lower cost"
+        },
+        {
+          "placeId": "INT010",
+          "reason": "Amsterdam scenic modern culture, comparable tier"
+        },
+        {
+          "placeId": "INT024",
+          "reason": "Lisbon scenic culture at medium budget"
+        }
+      ],
+      "description": "Zurich is Switzerland's largest city and one of the world's great financial centres, yet it pairs its prosperous reputation with remarkable natural beauty on the shores of a clear Alpine lake, with the snow-capped Alps visible on the horizon. The Altstadt's medieval lanes, the Kunsthaus art museum, and the lively Langstrasse nightlife district show a city of greater character and warmth than its banking image might suggest. Day trips to the Jungfraujoch, Rhine Falls, and Lake Lucerne are simply unmissable.",
+      "placeId": "INT032"
+    },
+    "INT033": {
+      "id": "INT033",
+      "name": "Interlaken",
+      "country": "Switzerland",
+      "category": "international",
+      "budgetCategory": "high",
+      "avgCostPerDay": 14000,
+      "budgetRange": {
+        "min": 8000,
+        "max": 28000
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "adventure",
+        "mountain",
+        "scenic",
+        "nature"
+      ],
+      "tags": [
+        "friends",
+        "couple",
+        "luxury",
+        "instagrammable"
+      ],
+      "rating": 4.7,
+      "alternatives": [
+        {
+          "placeId": "INT030",
+          "reason": "Queenstown comparable adventure and mountain grandeur"
+        },
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara mountain adventure at fraction of price"
+        },
+        {
+          "placeId": "INT028",
+          "reason": "Cape Town scenic adventure, medium budget"
+        }
+      ],
+      "description": "Interlaken sits in a jaw-dropping position between Lake Thun and Lake Brienz, directly beneath the Eiger, Mönch, and Jungfrau peaks of the Swiss Alps. It is Europe's premier adventure sports destination, with world-class skydiving, paragliding, canyoning, and skiing all on offer from a single base. The Jungfraujoch, Europe's highest railway station, provides one of the continent's most spectacular viewpoints and is easily accessible as a day trip.",
+      "placeId": "INT033"
+    },
+    "INT034": {
+      "id": "INT034",
+      "name": "Kuala Lumpur",
+      "country": "Malaysia",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2800,
+      "budgetRange": {
+        "min": 1500,
+        "max": 6000
+      },
+      "bestSeason": [
+        "summer",
+        "winter",
+        "monsoon"
+      ],
+      "vibe": [
+        "modern",
+        "vibrant",
+        "cultural",
+        "street-food"
+      ],
+      "tags": [
+        "solo",
+        "friends",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.3,
+      "alternatives": [
+        {
+          "placeId": "INT003",
+          "reason": "Bangkok vibrant street-food culture, similar low cost"
+        },
+        {
+          "placeId": "INT021",
+          "reason": "Ho Chi Minh City modern street-food buzz, same budget"
+        },
+        {
+          "placeId": "INT027",
+          "reason": "Hanoi cultural heritage and street food, comparable price"
+        }
+      ],
+      "description": "Kuala Lumpur is Malaysia's dynamic capital, a city where the gleaming Petronas Twin Towers, once the world's tallest buildings, rise above a skyline that mixes Islamic architecture, colonial heritage, and ultramodern development. The Batu Caves, Chinatown's Petaling Street, and the Little India district of Brickfields offer vivid cultural contrasts within a short distance. Its extraordinary hawker food culture — nasi lemak, char kway teow, roti canai — is among Southeast Asia's richest.",
+      "placeId": "INT034"
+    },
+    "INT035": {
+      "id": "INT035",
+      "name": "Tbilisi",
+      "country": "Georgia",
+      "category": "international",
+      "budgetCategory": "low",
+      "avgCostPerDay": 2500,
+      "budgetRange": {
+        "min": 1200,
+        "max": 5500
+      },
+      "bestSeason": [
+        "summer",
+        "winter"
+      ],
+      "vibe": [
+        "cultural",
+        "offbeat",
+        "scenic",
+        "heritage"
+      ],
+      "tags": [
+        "solo",
+        "couple",
+        "budget",
+        "instagrammable"
+      ],
+      "rating": 4.5,
+      "alternatives": [
+        {
+          "placeId": "INT012",
+          "reason": "Ella scenic cultural offbeat at same budget"
+        },
+        {
+          "placeId": "INT009",
+          "reason": "Kathmandu cultural heritage adventure, comparable cost"
+        },
+        {
+          "placeId": "INT023",
+          "reason": "Pokhara mountain offbeat scenic, equally affordable"
+        }
+      ],
+      "description": "Tbilisi is one of Europe's most underrated capitals, a city of extraordinary architectural eclecticism where Persian-style balconied Old Town houses, Russian Orthodox churches, and modernist glass structures all coexist along the banks of the Mtkvari River. The Narikala fortress, the sulphur bath district of Abanotubani, and the vibrant wine bar scene in Fabrika make it a city of constant discovery. Georgia's legendary wine culture, renowned hospitality, and Caucasian cuisine of walnuts, pomegranates, and slow-braised meats make it one of travel's most rewarding new frontiers.",
+      "placeId": "INT035"
+    }
+  },
+  "seasonalTrips": {
+    "summer": {
+      "low": [
+        "IN004",
+        "IN006",
+        "IN011",
+        "IN017",
+        "IN020",
+        "IN021",
+        "IN023",
+        "IN026",
+        "IN027",
+        "IN029",
+        "IN031",
+        "IN033",
+        "IN034",
+        "INT003",
+        "INT009",
+        "INT012",
+        "INT017",
+        "INT021",
+        "INT023",
+        "INT027",
+        "INT031",
+        "INT034",
+        "INT035"
+      ],
+      "medium": [
+        "IN002",
+        "IN003",
+        "IN010",
+        "IN012",
+        "IN013",
+        "IN015",
+        "IN018",
+        "IN024",
+        "IN028",
+        "IN030",
+        "IN032",
+        "INT001",
+        "INT006",
+        "INT015",
+        "INT020",
+        "INT024",
+        "INT025",
+        "INT026",
+        "INT028",
+        "INT029"
+      ],
+      "high": [
+        "IN005",
+        "IN007",
+        "IN009",
+        "IN014",
+        "IN019",
+        "IN022",
+        "IN035",
+        "INT002",
+        "INT004",
+        "INT007",
+        "INT008",
+        "INT010",
+        "INT011",
+        "INT013",
+        "INT014",
+        "INT016",
+        "INT018",
+        "INT019",
+        "INT022",
+        "INT030",
+        "INT032",
+        "INT033"
+      ]
+    },
+    "winter": {
+      "low": [
+        "IN004",
+        "IN006",
+        "IN008",
+        "IN011",
+        "IN016",
+        "IN017",
+        "IN021",
+        "IN029",
+        "IN031",
+        "IN033",
+        "IN034",
+        "INT003",
+        "INT009",
+        "INT012",
+        "INT017",
+        "INT021",
+        "INT023",
+        "INT027",
+        "INT031",
+        "INT034",
+        "INT035"
+      ],
+      "medium": [
+        "IN001",
+        "IN002",
+        "IN003",
+        "IN010",
+        "IN012",
+        "IN013",
+        "IN018",
+        "IN024",
+        "IN025",
+        "IN030",
+        "IN032",
+        "INT001",
+        "INT006",
+        "INT015",
+        "INT020",
+        "INT024",
+        "INT025",
+        "INT026",
+        "INT029"
+      ],
+      "high": [
+        "IN005",
+        "IN009",
+        "IN014",
+        "IN019",
+        "IN022",
+        "INT002",
+        "INT004",
+        "INT005",
+        "INT007",
+        "INT008",
+        "INT011",
+        "INT014",
+        "INT016",
+        "INT019",
+        "INT030",
+        "INT032",
+        "INT033"
+      ]
+    },
+    "monsoon": {
+      "low": [
+        "IN004",
+        "IN008",
+        "IN016",
+        "IN020",
+        "IN023",
+        "IN026",
+        "IN027",
+        "INT003",
+        "INT012",
+        "INT017",
+        "INT021",
+        "INT027",
+        "INT031",
+        "INT034"
+      ],
+      "medium": [
+        "IN001",
+        "IN010",
+        "IN013",
+        "IN018",
+        "IN025",
+        "IN028",
+        "IN032",
+        "INT001",
+        "INT020",
+        "INT025",
+        "INT026"
+      ],
+      "high": [
+        "IN005",
+        "IN014",
+        "IN019",
+        "IN022",
+        "INT007",
+        "INT019"
+      ]
+    }
+  },
+  "trending": {
+    "india": [
+      {
+        "placeId": "IN022",
+        "rank": 1,
+        "score": 99
+      },
+      {
+        "placeId": "IN007",
+        "rank": 2,
+        "score": 97
+      },
+      {
+        "placeId": "IN005",
+        "rank": 3,
+        "score": 95
+      },
+      {
+        "placeId": "IN009",
+        "rank": 4,
+        "score": 93
+      },
+      {
+        "placeId": "IN014",
+        "rank": 5,
+        "score": 91
+      },
+      {
+        "placeId": "IN035",
+        "rank": 6,
+        "score": 89
+      },
+      {
+        "placeId": "IN002",
+        "rank": 7,
+        "score": 87
+      },
+      {
+        "placeId": "IN025",
+        "rank": 8,
+        "score": 85
+      },
+      {
+        "placeId": "IN015",
+        "rank": 9,
+        "score": 83
+      },
+      {
+        "placeId": "IN001",
+        "rank": 10,
+        "score": 81
+      }
+    ],
+    "international": [
+      {
+        "placeId": "INT007",
+        "rank": 1,
+        "score": 99
+      },
+      {
+        "placeId": "INT013",
+        "rank": 2,
+        "score": 97
+      },
+      {
+        "placeId": "INT019",
+        "rank": 3,
+        "score": 95
+      },
+      {
+        "placeId": "INT030",
+        "rank": 4,
+        "score": 93
+      },
+      {
+        "placeId": "INT004",
+        "rank": 5,
+        "score": 91
+      },
+      {
+        "placeId": "INT014",
+        "rank": 6,
+        "score": 89
+      },
+      {
+        "placeId": "INT002",
+        "rank": 7,
+        "score": 87
+      },
+      {
+        "placeId": "INT011",
+        "rank": 8,
+        "score": 85
+      },
+      {
+        "placeId": "INT033",
+        "rank": 9,
+        "score": 83
+      },
+      {
+        "placeId": "INT001",
+        "rank": 10,
+        "score": 81
+      }
+    ]
+  }
+}

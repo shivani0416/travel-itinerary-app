@@ -1,0 +1,80 @@
+{
+  "India": {
+    "Goa": {
+      "budget": "medium",
+      "season": ["winter", "spring"],
+      "type": ["friends", "solo"],
+      "best_time": "Nov - Feb",
+      "must_visit": ["Baga Beach", "Fort Aguada", "Dudhsagar Falls"],
+      "alternatives": ["Gokarna", "Pondicherry"],
+      "itinerary": {
+        "2": [
+          {
+            "day": 1,
+            "places": ["Baga Beach", "Calangute"],
+            "food": "Seafood",
+            "budget": "₹1500"
+          },
+          {
+            "day": 2,
+            "places": ["Fort Aguada", "Anjuna Market"],
+            "food": "Street Food",
+            "budget": "₹1800"
+          }
+        ]
+      }
+    },
+
+    "Manali": {
+      "budget": "low",
+      "season": ["summer", "winter"],
+      "type": ["solo", "friends"],
+      "best_time": "Oct - Feb",
+      "must_visit": ["Solang Valley", "Rohtang Pass"],
+      "alternatives": ["Shimla", "Kasol"],
+      "itinerary": {
+        "2": [
+          {
+            "day": 1,
+            "places": ["Solang Valley"],
+            "food": "Local Food",
+            "budget": "₹1000"
+          },
+          {
+            "day": 2,
+            "places": ["Rohtang Pass"],
+            "food": "Cafe",
+            "budget": "₹1200"
+          }
+        ]
+      }
+    }
+  },
+
+  "International": {
+    "Bali": {
+      "budget": "high",
+      "season": ["summer", "spring"],
+      "type": ["friends", "solo"],
+      "best_time": "Apr - Oct",
+      "must_visit": ["Ubud", "Tanah Lot Temple"],
+      "alternatives": ["Thailand", "Maldives"],
+      "itinerary": {
+        "2": [
+          {
+            "day": 1,
+            "places": ["Ubud"],
+            "food": "Balinese Cuisine",
+            "budget": "₹5000"
+          },
+          {
+            "day": 2,
+            "places": ["Tanah Lot Temple"],
+            "food": "Seafood",
+            "budget": "₹6000"
+          }
+        ]
+      }
+    }
+  }
+}
